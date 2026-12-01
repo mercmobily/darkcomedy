@@ -73,7 +73,7 @@ Copy the structure of `festivals/2026-wodc7/festival.json`. Fields, in this orde
 | `tagline` | no | One line for the archive (e.g. `"De-light after times of darkness."`) |
 | `intro` | no | Home-page headline, e.g. `"A World of Dark Comedy 8 is on its way to you!"` |
 | `blurb` | no | List of paragraphs for the home page. May contain `<strong>…</strong>`; nothing else |
-| `trailer` | no | YouTube video id only: `"t5bQ6sL7jWE"` |
+| `trailer` | no | YouTube video id only: `"t5bQ6sL7jWE"`. Shown on the home page under the blurb, later on the archive page. Upload it to the Over The Fence Comedy Film Festival YouTube channel |
 | `screenings` | no | `[{"venue": "Luna Cinema Leederville", "date": "Fri 3 Dec 2027", "time": "6.30pm", "tickets": "https://…"}]`. Keep the date and time written exactly like that: `build.py` reads them to tell Google about the event |
 | `intermission_after` | no | Number of the last film before the interval, e.g. `6`. When set, films are numbered |
 | `awards` | no | After the festival: `[{"award": "Most Popular Films", "places": [{"film": "<slug>", "quote": "“…”"}, …]}]` (1st, 2nd, 3rd…) |

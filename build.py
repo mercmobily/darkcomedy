@@ -244,6 +244,7 @@ def build_home():
   <p class="eyebrow">{esc(f["title"])}</p>
   <h1>{esc(f.get("intro") or f["title"])}</h1>
   <div class="blurb">{blurb}</div>
+  {f'<div class="home-trailer">{trailer(f)}</div>' if f.get('trailer') else ''}
 </section>
 <section class="band" id="tickets">
   <div class="wrap"><div class="section-head"><h2>Screenings &amp; tickets</h2>{rating_mark(f)}</div>{screenings(f)}</div>
